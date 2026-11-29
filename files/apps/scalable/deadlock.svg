@@ -7,7 +7,7 @@
    viewBox="0 0 142.78026 137.53151"
    version="1.1"
    id="svg5"
-   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
    sodipodi:docname="deadlock.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -25,13 +25,13 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="false"
-     inkscape:zoom="0.64428061"
-     inkscape:cx="-106.32013"
-     inkscape:cy="169.18094"
+     inkscape:zoom="2.5771224"
+     inkscape:cx="190.32856"
+     inkscape:cy="180.62782"
      inkscape:window-width="1710"
      inkscape:window-height="943"
      inkscape:window-x="0"
-     inkscape:window-y="35"
+     inkscape:window-y="37"
      inkscape:window-maximized="0"
      inkscape:current-layer="g24763" />
   <defs
@@ -90,7 +90,7 @@
        transform="matrix(0.87067267,0,0,0.87067267,-28.526155,-23.19246)">
       <g
          id="g435"
-         style="opacity:0.520784;fill:#333333"
+         style="display:none;opacity:0.520784;fill:#333333"
          transform="matrix(1.3937875,0,0,1.3937875,-60.391157,-70.863384)">
         <rect
            style="fill:#333333;fill-opacity:1;stroke-width:0.264999"
@@ -140,9 +140,9 @@
          sodipodi:nodetypes="ccccc" />
       <path
          style="fill:#1a1a1a;stroke-width:0.308124"
-         d="m 211.96203,185.43298 -117.270462,0.23988 c -0.775948,-7.04955 -0.116105,-9.71732 0.40676,-10.70574 l 116.832532,-0.46994 c 0.28156,3.6995 0.39565,7.3655 0.0312,10.9358 z"
+         d="m 211.96203,185.43298 -117.43062,0.24078 c -0.775948,-7.04955 -0.31015,-9.50511 0,-10.73575 l 117.6567,-0.44083 c 0.28156,3.6995 -0.20247,7.40301 -0.56692,10.97331 z"
          id="path2"
-         sodipodi:nodetypes="ccccc" />
+         sodipodi:nodetypes="cccccc" />
       <path
          style="fill:#1a1a1a;stroke-width:0.303884"
          d="M 105.9074,125.99978 206.3812,229.58494 203.45674,232.2354 102.23577,128.46736 Z"
